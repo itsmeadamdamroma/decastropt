@@ -119,6 +119,12 @@ Tutte le response includono Link headers per agent discovery:
 - /blog/allenamento-post-infortunio-roma.html
 - /blog/personal-trainer-donna-roma.html
 - /blog/nutrizione-sportiva-calcolo-macronutrienti.html
+- /blog/esercizio-e-mal-di-schiena-cosa-dice-la-ricerca.html
+- /blog/forza-della-presa-cosa-dice-del-tuo-cuore.html
+- /blog/forza-muscolare-e-diabete-cosa-dice-la-ricerca.html
+- /blog/corda-per-saltare-benefici-cosa-dice-la-ricerca.html
+- /blog/progressione-dei-carichi-quanto-pesa-la-scienza.html
+- /blog/squat-posizione-piedi-la-scienza.html
 
 ## Contatti
 
