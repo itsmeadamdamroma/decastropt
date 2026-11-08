@@ -52,6 +52,11 @@
       "source": "/blog/titolo-seo-come-aumentare-la-tua-forza-massima-con-un-personal-trainer-a-roma.html",
       "destination": "/blog/progressione-dei-carichi-quanto-pesa-la-scienza.html",
       "permanent": true
+    },
+    {
+      "source": "/linkedin-callback",
+      "destination": "/linkedin-callback.html",
+      "permanent": false
     }
   ],
   "headers": [
