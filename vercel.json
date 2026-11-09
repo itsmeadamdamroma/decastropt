@@ -57,6 +57,16 @@
       "source": "/linkedin-callback",
       "destination": "/linkedin-callback.html",
       "permanent": false
+    },
+    {
+      "source": "/blog/personal-trainer-over-50-roma-cosa-cambia.html",
+      "destination": "/blog/allenamento-over-50-cosa-cambia.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/hyrox-roma-come-prepararsi.html",
+      "destination": "/blog/hyrox-preparazione-12-settimane.html",
+      "permanent": true
     }
   ],
   "headers": [
