@@ -1,6 +1,15 @@
 # Decastro PT — Training Lab
 
-Il tuo personal trainer a Roma. Schede personalizzate, metodo scientifico, risultati misurabili.
+Schede di allenamento personalizzate in PDF, costruite sui tuoi dati reali (BMI, BMR, TDEE,
+composizione corporea) e consegnate via email in 48-72 ore. Italiano e inglese, ovunque tu sia.
+Metodo scientifico, protocolli con fonti (DOI) e progressione misurabile.
+
+## Prodotto
+
+- [Schede di allenamento in PDF](https://decastropt.com/schede.html)
+- [Piani di allenamento IT](https://decastropt.com/piani/)
+- [Workout plans EN](https://decastropt.com/plans/)
+- [English site](https://decastropt.com/en/)
 
 ## Servizi
 
