@@ -67,6 +67,21 @@
       "source": "/blog/hyrox-roma-come-prepararsi.html",
       "destination": "/blog/hyrox-preparazione-12-settimane.html",
       "permanent": true
+    },
+    {
+      "source": "/prezzi",
+      "destination": "/servizi.html",
+      "permanent": true
+    },
+    {
+      "source": "/contatti",
+      "destination": "/#contatti",
+      "permanent": true
+    },
+    {
+      "source": "/scheda-allenamento-personalizzata",
+      "destination": "/schede.html",
+      "permanent": true
     }
   ],
   "headers": [
