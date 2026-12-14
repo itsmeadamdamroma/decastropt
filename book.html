@@ -124,7 +124,8 @@ document.getElementById('call-form').addEventListener('submit', async function (
       contact: f.contact.value.trim(),
       email: f.email.value.trim(),
       goal: f.goal.value,
-      slot: f.slot.value
+      slot: f.slot.value,
+      source: new URLSearchParams(location.search).get('utm_source') || document.referrer || 'direct'
     }
   };
   err.style.display = 'none';

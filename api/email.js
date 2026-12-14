@@ -285,6 +285,7 @@ export default async function handler(req, res) {
           ['Obiettivo', d.goal || '—'],
           ['Slot preferito', d.slot || '—'],
           ['Lingua', d.lang === 'en' ? 'EN' : 'IT'],
+          ['Fonte', d.source || 'diretta'],
           ['Ricevuta', new Date().toISOString().slice(0,16).replace('T',' ')+' UTC']
         ])}
         <a href="tel:${String(d.contact).replace(/[^+0-9]/g,'')}" style="display:inline-block;background:${AC};color:#000000;font-weight:600;font-size:14px;padding:16px 32px;text-decoration:none;margin:8px 8px 16px 0;font-family:${FH};text-transform:uppercase;letter-spacing:0.025em;border-radius:0;">Chiama ora</a>
