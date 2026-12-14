@@ -271,6 +271,27 @@ export default async function handler(req, res) {
       `);
       subject = `🥗 Nutrizione — nuova richiesta: ${d.name}`;
       break;
+    case 'call-request':
+      if (!d.name || !d.contact) { res.status(400).json({error:'Missing: name, contact'}); return; }
+      recipient = NOTIFY_EMAIL;
+      html = wrap(`
+        ${label('CALL — NUOVA RICHIESTA')}
+        ${heading('Qualcuno vuole parlare')}
+        ${ptext('Richiesta dal form call su <a href="' + SITE_URL + (d.lang === 'en' ? '/book.html' : '/prenota.html') + '" style="color:' + AC + ';text-decoration:none;">' + SITE_URL + (d.lang === 'en' ? '/book.html' : '/prenota.html') + '</a>')}
+        ${tbl([
+          ['Nome', d.name],
+          ['Telefono', d.contact],
+          ['Email', d.email || '—'],
+          ['Obiettivo', d.goal || '—'],
+          ['Slot preferito', d.slot || '—'],
+          ['Lingua', d.lang === 'en' ? 'EN' : 'IT'],
+          ['Ricevuta', new Date().toISOString().slice(0,16).replace('T',' ')+' UTC']
+        ])}
+        <a href="tel:${String(d.contact).replace(/[^+0-9]/g,'')}" style="display:inline-block;background:${AC};color:#000000;font-weight:600;font-size:14px;padding:16px 32px;text-decoration:none;margin:8px 8px 16px 0;font-family:${FH};text-transform:uppercase;letter-spacing:0.025em;border-radius:0;">Chiama ora</a>
+        <a href="https://wa.me/${String(d.contact).replace(/[^0-9]/g,'').replace(/^0+/,'')}" style="display:inline-block;background:${SF};color:${TX};font-weight:600;font-size:14px;padding:16px 32px;text-decoration:none;margin:8px 0 16px;font-family:${FH};text-transform:uppercase;letter-spacing:0.025em;border-radius:0;border:1px solid ${BD};">WhatsApp</a>
+      `);
+      subject = `📞 CALL — ${d.name} · ${d.slot || 'slot da concordare'}`;
+      break;
     default:
       res.status(400).json({error:`Unknown: ${template}`});
       return;

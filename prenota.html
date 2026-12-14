@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prenota una call gratuita di 15 minuti | Decastro PT</title>
+<meta name="description" content="15 minuti al telefono sui tuoi numeri reali: peso, altezza, attività, obiettivo. Capiamo se una scheda di allenamento in PDF è la strada giusta. Gratis, senza impegno.">
+<link rel="canonical" href="https://decastropt.com/prenota.html">
+<link rel="alternate" hreflang="it" href="https://decastropt.com/prenota.html">
+<link rel="alternate" hreflang="en" href="https://decastropt.com/book.html">
+<link rel="alternate" hreflang="x-default" href="https://decastropt.com/prenota.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prenota una call gratuita di 15 minuti | Decastro PT">
+<meta property="og:description" content="15 minuti sui tuoi numeri reali. Nessun impegno, nessuna vendita a pressione.">
+<meta property="og:url" content="https://decastropt.com/prenota.html">
+<meta property="og:image" content="https://decastropt.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0a0a;color:#e8e8e8;font-family:'Outfit',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:#F97316;text-decoration:none}
+.wrap{max-width:720px;margin:0 auto;padding:28px 20px 80px}
+.brand{font-family:'Oswald',sans-serif;font-size:22px;font-weight:700;letter-spacing:-.02em;text-transform:uppercase;color:#e8e8e8}
+.brand span{color:#F97316}
+.kicker{margin-top:40px;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#F97316}
+h1{font-family:'Oswald',sans-serif;font-size:clamp(34px,7vw,54px);line-height:.98;text-transform:uppercase;letter-spacing:-.025em;margin:10px 0 18px}
+.sub{color:#94A3B8;font-size:17px;font-weight:300;max-width:56ch}
+.card{margin-top:28px;background:#141414;border:1px solid rgba(255,255,255,.1);padding:22px}
+label{display:block;font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#94A3B8;margin-bottom:7px}
+input,select,textarea{width:100%;background:#0a0a0a;border:1px solid rgba(255,255,255,.14);color:#e8e8e8;padding:14px;font-family:'Outfit',sans-serif;font-size:16px;border-radius:0;-webkit-appearance:none;appearance:none}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#F97316}
+.field{margin-bottom:16px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:560px){.row{grid-template-columns:1fr}}
+button{width:100%;background:#F97316;color:#000;border:0;padding:18px;font-family:'Oswald',sans-serif;font-size:17px;font-weight:600;text-transform:uppercase;letter-spacing:.03em;cursor:pointer}
+button:disabled{opacity:.6;cursor:wait}
+.wa{display:block;text-align:center;margin-top:14px;padding:16px;border:1px solid rgba(255,255,255,.14);color:#e8e8e8;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.03em;font-size:15px}
+.trust{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px 22px;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#64748B}
+.ok{display:none;margin-top:26px;border-left:3px solid #F97316;padding:16px 18px;background:#141414;color:#e8e8e8}
+.err{display:none;margin-top:14px;color:#f87171;font-size:14px}
+.steps{margin:34px 0 0;padding-left:18px;color:#94A3B8;font-size:15px;font-weight:300}
+.steps li{margin-bottom:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a href="/" class="brand">Decastro<span>.</span></a>
+
+  <p class="kicker">Call gratuita · 15 minuti</p>
+  <h1>Parliamo dei tuoi<br>numeri reali</h1>
+  <p class="sub">Niente questionari infiniti: 15 minuti al telefono, io e te. Peso, altezza, lavoro, tempo che hai davvero, obiettivo. Poi ti dico se una scheda in PDF serve — e se non serve, te lo dico lo stesso.</p>
+
+  <form id="call-form" class="card" novalidate>
+    <div class="field">
+      <label for="name">Nome *</label>
+      <input id="name" name="name" type="text" autocomplete="name" required placeholder="Come ti chiami">
+    </div>
+    <div class="row">
+      <div class="field">
+        <label for="contact">Telefono / WhatsApp *</label>
+        <input id="contact" name="contact" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+39 ...">
+      </div>
+      <div class="field">
+        <label for="email">Email (opzionale)</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="tu@email.com">
+      </div>
+    </div>
+    <div class="row">
+      <div class="field">
+        <label for="goal">Obiettivo</label>
+        <select id="goal" name="goal">
+          <option>Scheda di allenamento in PDF</option>
+          <option>Perdere grasso</option>
+          <option>Mettere massa / forza</option>
+          <option>Ricompensare dopo una pausa</option>
+          <option>Allenarmi a casa con poco tempo</option>
+          <option>Altro</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="slot">Quando ti va bene</label>
+        <select id="slot" name="slot">
+          <option>Oggi pomeriggio (15-18)</option>
+          <option>Oggi sera (18-21)</option>
+          <option>Domani mattina (9-12)</option>
+          <option>Domani pomeriggio (15-18)</option>
+          <option>Flessibile, dimmi tu</option>
+        </select>
+      </div>
+    </div>
+    <button type="submit" id="submit-btn">Richiedi la call</button>
+    <a class="wa" href="https://wa.me/393513838701?text=Ciao%20Davide%2C%20vorrei%20prenotare%20la%20call%20gratuita%20di%2015%20minuti">Oppure scrivimi su WhatsApp</a>
+    <p class="err" id="err"></p>
+  </form>
+
+  <div class="ok" id="ok">
+    <strong>Richiesta ricevuta.</strong><br>
+    Ti chiamo io, di persona, entro poche ore nella fascia che hai scelto. Se hai fretta, WhatsApp è già aperto qui sopra.
+  </div>
+
+  <ol class="steps">
+    <li>Mi dici dove sei adesso: peso, altezza, quante volte ti alleni.</li>
+    <li>Ti dico cosa ha senso fare nelle prossime 8 settimane — numeri, non slogan.</li>
+    <li>Se vuoi, la scheda in PDF arriva in 48-72 ore, costruita su quei numeri.</li>
+  </ol>
+
+  <div class="trust">
+    <span>72 guide pubblicate</span>
+    <span>8 studi peer-reviewed (DOI)</span>
+    <span>5.0 Google · 7 recensioni</span>
+  </div>
+</div>
+
+<script>
+document.getElementById('call-form').addEventListener('submit', async function (e) {
+  e.preventDefault();
+  const f = e.target, btn = document.getElementById('submit-btn'), err = document.getElementById('err');
+  const data = {
+    template: 'call-request',
+    lang: 'it',
+    data: {
+      name: f.name.value.trim(),
+      contact: f.contact.value.trim(),
+      email: f.email.value.trim(),
+      goal: f.goal.value,
+      slot: f.slot.value
+    }
+  };
+  err.style.display = 'none';
+  if (!data.data.name || !data.data.contact) { err.textContent = 'Servono nome e telefono per richiamarti.'; err.style.display = 'block'; return; }
+  btn.disabled = true; btn.textContent = 'Invio...';
+  try {
+    const r = await fetch('/api/email', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    f.style.display = 'none';
+    document.getElementById('ok').style.display = 'block';
+    document.getElementById('ok').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  } catch (ex) {
+    err.innerHTML = 'Invio non riuscito. Scrivimi su <a href="https://wa.me/393513838701">WhatsApp</a> o a <a href="mailto:info@decastropt.com">info@decastropt.com</a>.';
+    err.style.display = 'block';
+    btn.disabled = false; btn.textContent = 'Richiedi la call';
+  }
+});
+</script>
+</body>
+</html>
