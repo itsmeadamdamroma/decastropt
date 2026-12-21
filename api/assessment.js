@@ -114,8 +114,9 @@ function calcBMI(d) {
   return `${bmi.toFixed(1)} (${cat})`;
 }
 
-async function sendEmail(to, subject, html) {
+async function sendEmail(to, subject, html, replyTo) {
   const body = { from: FROM_EMAIL, to: Array.isArray(to) ? to : [to], subject, html, text: html.replace(/<[^>]*>/g,'') };
+  if (replyTo) body.reply_to = Array.isArray(replyTo) ? replyTo : [replyTo];
   const r = await fetch('https://api.resend.com/emails', {
     method: 'POST',
     headers: { 'Authorization': `Bearer ${RESEND_API_KEY}`, 'Content-Type': 'application/json' },
@@ -140,9 +141,9 @@ export default async function handler(req, res) {
   console.log('ASSESSMENT_LEAD', JSON.stringify(d));
 
   // Send to trainer
-  const trainerRes = await sendEmail(TRAINER_EMAIL, `Nuova richiesta scheda — ${d.name} (${d.goal||'?'})`, trainerEmail(d));
+  const trainerRes = await sendEmail(TRAINER_EMAIL, `Nuova richiesta scheda — ${d.name} (${d.goal||'?'})`, trainerEmail(d), d.email);
   // Send confirmation to customer
-  const customerRes = await sendEmail(d.email, 'Richiesta ricevuta — Decastro PT', customerEmail(d));
+  const customerRes = await sendEmail(d.email, 'Richiesta ricevuta — Decastro PT', customerEmail(d), TRAINER_EMAIL);
 
   res.status(200).json({
     sent: trainerRes.success && customerRes.success,
